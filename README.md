@@ -12,7 +12,7 @@ If you have interesting projects to work on, I’d be happy to contribute, wheth
 
 # Professional and Personal Projects:
 
-### Nebu Ledger — Personal Finance Tracker (just started, work in progress)
+### Nabu Ledger — Personal Finance Tracker (just started, work in progress)
 
 A personal finance tracking application focused on **simplicity**, **data ownership** with **multi-currency support**, **group expense management**, and seamless usage across devices via **PWA**.
 
